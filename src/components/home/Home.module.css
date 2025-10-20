@@ -1,0 +1,14 @@
+.home {
+  background-color: #1abc9c;
+  min-height: 100vh;
+}
+
+.homeImg {
+  width: 250px;
+}
+
+.line {
+  width: 80px;
+  height: 4px;
+  background-color: white;
+}
